@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pytest_cache/
+.venv/
+venv/
+
+# Git
+.git
+.gitignore
+
+# Local env/secrets
+.env
+config.env.example
+
+# Logs and runtime files
+*.log
+lemon.log
+bot.log
+bot_output.log
+bot_console.log
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/ 

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pytest_cache/
+.venv/
+venv/
+
+# Env/Secrets
+.env
+credentials.json
+
+# Logs
+*.log
+lemon.log
+bot.log
+bot_output.log
+bot_console.log
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Git
+render.yaml.local 

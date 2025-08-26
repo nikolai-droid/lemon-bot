@@ -1,0 +1,16 @@
+[Unit]
+Description=Lemon Discord Bot
+After=network.target
+
+[Service]
+Type=simple
+User=nigelei
+WorkingDirectory=/Users/nigelei/discord-bot
+ExecStart=/usr/bin/python3 /Users/nigelei/discord-bot/main.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target 

@@ -1,0 +1,21 @@
+services:
+  - type: worker
+    name: lemon-discord-bot
+    env: python
+    plan: starter
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    autoDeploy: true
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: BOT_PREFIX
+        value: '!'
+      # If you use Google Sheets with a service account, set these too:
+      # - key: GOOGLE_APPLICATION_CREDENTIALS_JSON
+      #   sync: false
+      # - key: SHEETS_SPREADSHEET_ID
+      #   sync: false
+      # - key: SHEETS_RANGE
+      #   sync: false 
